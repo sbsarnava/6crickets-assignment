@@ -1,10 +1,10 @@
 <!-- <router-outlet /> -->
 <div class="container min-h-screen min-w-screen">
-  <div class="flex items-center justify-center">
+  <div class="flex items-center justify-center min-h-screen">
     @if (secondsLeft() > 0) {
-      <span>Seconds left to deadline: {{ secondsLeft() }}</span>
+      <span class="text-6xl font-bold">Seconds left to deadline: {{ secondsLeft() }}</span>
     } @else {
-      <span>Welcome !</span>
+      <span class="text-6xl font-bold">Welcome !</span>
     }
   </div>
 </div>
